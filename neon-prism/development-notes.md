@@ -1,4 +1,4 @@
 # neon-prism
 
-Development progress: step 8 of 10.
+Development progress: step 9 of 10.
 Language: javascript.
